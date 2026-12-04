@@ -1,0 +1,45 @@
+# Development SDK
+/flutter/
+/Android/
+/cmdline-tools/
+
+# Flutter and Dart cache
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Android and Gradle
+**/.gradle/
+**/.cxx/
+**/local.properties
+
+# IDE
+**/.idea/
+**/.vscode/
+*.iml
+
+# Installation files
+*.apk
+*.aab
+*.zip
+
+# Backup
+**/bullet_journal_backup/
+**/main_backup.dart
+
+# Sensitive information
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+*.pem
+
+# Temporary files
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
