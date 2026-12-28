@@ -481,7 +481,7 @@ class _JournalState extends State<Journal> {
         if (daily.isEmpty)
           const Padding(
             padding: EdgeInsets.all(20),
-            child: Text('尚無紀錄，開始記下今天吧。'),
+            child: Text('尚無紀錄，記下今天的第一筆筆記吧。'),
           ),
         ...daily.map(entryCard),
       ],
