@@ -46,3 +46,12 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# BJ update tooling
+/build/
+*.jks
+*.keystore
+key.properties
+/local.properties
+/android/local.properties
+*.apk

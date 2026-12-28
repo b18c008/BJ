@@ -1,3 +1,5 @@
+import 'bj_update/update_button.dart';
+
 import 'dart:convert';
 
 import 'package:material_ui/material_ui.dart';
@@ -511,7 +513,10 @@ class _JournalState extends State<Journal> {
     builder: (context, c) {
       final mobile = c.maxWidth < 700;
       return Scaffold(
-        appBar: AppBar(title: const Text('BULLET JOURNAL  •  個人子彈筆記')),
+        appBar: AppBar(
+          title: const Text('BULLET JOURNAL  •  個人子彈筆記'),
+          actions: const [BjUpdateButton()],
+        ),
         drawer: mobile
             ? Drawer(
                 child: SafeArea(
